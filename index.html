@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ping App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="logo-group">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="24" height="24" rx="6" fill="#FF4F18" />
+                    <path d="M15 8C13.5 8 12 8 9 8C7.5 8 7 9.5 7 11.5C7 13.5 8 16 11.5 16C15 16 16.5 13.5 16.5 12"
+                        stroke="white" stroke-width="2" stroke-linecap="round" />
+                    <path d="M16.5 12L14.5 10" stroke="white" stroke-width="2" stroke-linecap="round" />
+                </svg>
+                <span class="logo-text">Ping App</span>
+            </div>
+
+            <button class="join-btn">
+                <div class="btn-pattern"></div>
+                <span>Join waitlist</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="hero">
+        <div class="badge-wrapper">
+            <div class="badge">Your Everything App</div>
+        </div>
+
+        <div class="title-wrapper">
+            <h1 class="main-title">Just Ping It</h1>
+        </div>
+
+        <div class="globe-icon animate-fade-up" style="animation-delay: 0.2s;">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <!-- Horizontal lines -->
+                <path d="M2 12h20"></path>
+                <!-- Vertical ellipses (curves) representing longitude -->
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                </path>
+                <path d="M2 12A15.3 15.3 0 0 1 12 8a15.3 15.3 0 0 1 10 4"></path>
+                <path d="M2 12A15.3 15.3 0 0 0 12 16a15.3 15.3 0 0 0 10-4"></path>
+            </svg>
+        </div>
+
+        <p class="subtitle animate-fade-up" style="animation-delay: 0.3s;">
+            The world gave up on the internet of money,<br>
+            <span class="highlight"><span class="serif-hook">we didn't.</span></span>
+        </p>
+    </main>
+
+    <!-- Section 2: Feature Showcase -->
+    <section class="section-container">
+        <h2 class="section-title animate-fade-up">what can you do with ping?</h2>
+        <p class="section-subtitle animate-fade-up" style="animation-delay: 0.1s;">What can't you do?</p>
+
+        <div class="feature-grid">
+            <!-- Utilizing pre-rendered assets for perfect 1:1 Apple fidelity -->
+            <img src="Assets/Background4.png" alt="Message anyone on earth" class="feature-card-img animate-fade-up"
+                style="animation-delay: 0.2s;">
+            <img src="Assets/Background2.png" alt="Send & receive money globally"
+                class="feature-card-img animate-fade-up" style="animation-delay: 0.3s;">
+            <img src="Assets/Background3.png" alt="When we say send anything, we mean anything"
+                class="feature-card-img animate-fade-up" style="animation-delay: 0.4s;">
+            <img src="Assets/Background.png" alt="Hold & Convert stable digital currencies seamlessly"
+                class="feature-card-img animate-fade-up" style="animation-delay: 0.5s;">
+        </div>
+    </section>
+
+    <!-- Section 3: Global Story Transition -->
+    <section class="story-section">
+        <p class="story-text animate-fade-up">
+            Email unlocked global communication.<br>
+            Chat made it instant.<br>
+            Payments went digital.
+        </p>
+        <h2 class="story-headline animate-fade-up" style="animation-delay: 0.1s;">
+            Now access<br>becomes <span class="highlight">global.</span>
+        </h2>
+    </section>
+
+    <!-- Section 4: Lifestyle Use Cases -->
+    <section class="section-container" style="padding-top: 0;">
+        <div class="lifestyle-grid">
+            <img src="Assets/Twitter post - 371.png" alt="Lifestyle use case 1" class="lifestyle-img animate-fade-up"
+                style="animation-delay: 0.1s;">
+            <img src="Assets/Twitter post - 372.png" alt="Lifestyle use case 2" class="lifestyle-img animate-fade-up"
+                style="animation-delay: 0.2s;">
+            <img src="Assets/Twitter post - 3733.png" alt="Lifestyle use case 3" class="lifestyle-img animate-fade-up"
+                style="animation-delay: 0.3s;">
+        </div>
+    </section>
+
+    <!-- Section 5: Final CTA & Watermark -->
+    <section class="cta-section">
+        <!-- We simulate the dotted PING watermark with CSS -->
+        <div class="ping-watermark animate-fade-up" style="animation-delay: 0.1s;">PING</div>
+
+        <p class="cta-intro animate-fade-up" style="animation-delay: 0.2s;">
+            A future made for all of us.<br>
+            By all of us.
+        </p>
+
+        <h2 class="cta-headline animate-fade-up" style="animation-delay: 0.3s;">
+            Access the global economy.<br>
+            <span class="highlight">Anywhere. Now.</span>
+        </h2>
+
+        <!-- Input Form -->
+        <div class="cta-form animate-fade-up" style="animation-delay: 0.4s;">
+            <input type="email" placeholder="Your email" class="email-input">
+            <button class="join-btn-cta"><strong>Join</strong> waitlist</button>
+        </div>
+
+        <!-- Marquee -->
+        <div class="marquee-container animate-fade-up" style="animation-delay: 0.5s;">
+            <div class="marquee-content">
+                <img src="Assets/Group 1618871000.png" alt="Flags marquee">
+                <img src="Assets/Group 1618871000.png" alt="Flags marquee">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-left">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                class="footer-logo-icon">
+                <path
+                    d="M21 12a9 9 0 0 1-9 9m9-9a9 9 0 0 0-9-9m9 9H3m9 9a9 9 0 0 1-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 0 1 9-9">
+                </path>
+            </svg>
+            <span class="footer-logo-text">Ping App</span>
+        </div>
+        <div class="footer-center">
+            <a href="#">Terms and Conditions</a>
+            <span class="dot-separator">&middot;</span>
+            <a href="#">Privacy and Cookie Policy</a>
+            <span class="dot-separator">&middot;</span>
+            <span>Wabi, Inc. &copy;2026</span>
+        </div>
+        <div class="footer-right">
+            <!-- Simple generic icons -->
+            <a href="#">𝕏</a>
+            <a href="#">Discord</a>
+            <a href="#">IG</a>
+            <a href="#">TikTok</a>
+        </div>
+    </footer>
+
+    <!-- Advanced UX Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
